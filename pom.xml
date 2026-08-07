@@ -1,6 +1,6 @@
 <!--
 
-    Copyright © 2016-2026 The Thingsboard Authors
+    Copyright © 2016-2026 The BasinOS Authors
 
     Licensed under the Apache License, Version 2.0 (the "License");
     you may not use this file except in compliance with the License.
@@ -879,7 +879,7 @@
                     <configuration>
                         <header>${main.dir}/license-header-template.txt</header>
                         <properties>
-                            <owner>The Thingsboard Authors</owner>
+                            <owner>The BasinOS Authors</owner>
                         </properties>
                         <excludes>
                             <exclude>**/.env</exclude>

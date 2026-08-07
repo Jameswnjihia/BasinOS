@@ -1,5 +1,5 @@
 ///
-/// Copyright © 2016-2026 The Thingsboard Authors
+/// Copyright © 2016-2026 The BasinOS Authors
 ///
 /// Licensed under the Apache License, Version 2.0 (the "License");
 /// you may not use this file except in compliance with the License.
@@ -168,7 +168,7 @@ export class MapDataLayersComponent implements ControlValueAccessor, OnInit, Val
   removeDataLayer(index: number) {
     (this.dataLayersFormGroup.get('dataLayers') as UntypedFormArray).removeAt(index);
   }
-  
+
   layerDrop(event: CdkDragDrop<string[]>) {
     const layersArray = this.dataLayersFormArray();
     const layer = layersArray.at(event.previousIndex);

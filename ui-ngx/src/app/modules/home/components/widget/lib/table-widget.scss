@@ -1,5 +1,5 @@
 /**
- * Copyright © 2016-2026 The Thingsboard Authors
+ * Copyright © 2016-2026 The BasinOS Authors
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -66,7 +66,7 @@
     }
 
     .mat-mdc-row {
-      background-color: rgba(0,0,0,0); 
+      background-color: rgba(0,0,0,0);
       &.tb-current-entity {
         background-color: var(--tb-current-entity-color);
         .mat-mdc-cell.mat-mdc-table-sticky {
@@ -90,7 +90,7 @@
         background-color:var(--tb-orig-background-color);
       }
     }
-  } 
+  }
 }
 
 :host-context(.tb-has-timewindow) {
