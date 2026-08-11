@@ -319,7 +319,7 @@ export const menuSectionMap = new Map<MenuId, MenuSection>([
     MenuId.mobile_center,
     {
       id: MenuId.mobile_center,
-      name: 'mobile.mobile-apps',
+      name: 'Mobile',
       type: 'link',
       path: '/mobile-center',
       icon: 'smartphone'
@@ -536,7 +536,7 @@ export const menuSectionMap = new Map<MenuId, MenuSection>([
     MenuId.monitor,
     {
       id: MenuId.monitor,
-      name: 'monitor.monitor',
+      name: 'Operations',
       type: 'toggle',
       path: '/monitor',
       icon: 'mdi:view-dashboard-outline'
@@ -556,7 +556,7 @@ export const menuSectionMap = new Map<MenuId, MenuSection>([
     MenuId.alarms,
     {
       id: MenuId.alarms,
-      name: 'alarm.alarm-list',
+      name: 'Alerts',
       type: 'link',
       path: '/alarms/alarms',
       icon: 'mdi:alert-outline'
@@ -566,7 +566,7 @@ export const menuSectionMap = new Map<MenuId, MenuSection>([
     MenuId.alarm_rules,
     {
       id: MenuId.alarm_rules,
-      name: 'alarm-rule.alarm-rules',
+      name: 'Alert Rules',
       type: 'link',
       path: '/alarms/alarm-rules',
       icon: 'tune'
@@ -586,7 +586,7 @@ export const menuSectionMap = new Map<MenuId, MenuSection>([
     MenuId.entities,
     {
       id: MenuId.entities,
-      name: 'entity.devices-and-assets',
+      name: 'Infrastructure',
       type: 'toggle',
       path: '/entities',
       icon: 'mdi:shape-outline'
@@ -666,7 +666,7 @@ export const menuSectionMap = new Map<MenuId, MenuSection>([
     MenuId.customers_and_users,
     {
       id: MenuId.customers_and_users,
-      name: 'customer.customers-and-users',
+      name: 'People',
       type: 'link',
       path: '/customers',
       icon: 'mdi:account-multiple-outline'
@@ -686,7 +686,7 @@ export const menuSectionMap = new Map<MenuId, MenuSection>([
     MenuId.data_processing,
     {
       id: MenuId.data_processing,
-      name: 'entity.data-processing',
+      name: 'Analytics',
       type: 'toggle',
       path: '/dataProcessing',
       icon: 'settings_ethernet',
@@ -696,7 +696,7 @@ export const menuSectionMap = new Map<MenuId, MenuSection>([
     MenuId.calculated_fields,
     {
       id: MenuId.calculated_fields,
-      name: 'entity.type-calculated-fields',
+      name: 'Calculated Data',
       type: 'link',
       path: '/calculatedFields',
       icon: 'mdi:function-variant',
@@ -706,7 +706,7 @@ export const menuSectionMap = new Map<MenuId, MenuSection>([
     MenuId.rule_chains,
     {
       id: MenuId.rule_chains,
-      name: 'rulechain.rulechains',
+      name: 'Rules',
       type: 'link',
       path: '/ruleChains',
       icon: 'settings_ethernet'
@@ -716,7 +716,7 @@ export const menuSectionMap = new Map<MenuId, MenuSection>([
     MenuId.edge_management,
     {
       id: MenuId.edge_management,
-      name: 'edge.management',
+      name: 'Edge',
       type: 'toggle',
       path: '/edgeManagement',
       icon: 'settings_input_antenna'
@@ -810,7 +810,7 @@ export const menuSectionMap = new Map<MenuId, MenuSection>([
     MenuId.iot_hub,
     {
       id: MenuId.iot_hub,
-      name: 'iot-hub.iot-hub',
+      name: 'Basin Hub',
       type: 'link',
       path: '/iot-hub',
       icon: 'mdi:hub-outline',

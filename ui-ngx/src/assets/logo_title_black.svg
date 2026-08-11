@@ -1,36 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 785 200">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="110" viewBox="0 0 520 110">
+
   <defs>
-    <linearGradient id="river" x1="20%" y1="0%" x2="90%" y2="100%">
-      <stop offset="0%" stop-color="#8FE0F5"/>
-      <stop offset="100%" stop-color="#0B6FC9"/>
+    <linearGradient id="river" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27A8E0"/>
+      <stop offset="100%" stop-color="#0057B8"/>
     </linearGradient>
   </defs>
-  <g transform="translate(10,0) scale(0.92)">
-    <clipPath id="circleClip"><circle cx="100" cy="100" r="90"/></clipPath>
-    <path d="M52,179 A90,90 0 1 1 100,190 A90,90 0 0 1 148,179"
-          fill="none" stroke="#12294D" stroke-width="8" stroke-linecap="round"/>
-    <g clip-path="url(#circleClip)">
-      <path d="M30,168 C50,142 68,160 100,150 C132,160 150,142 170,168 L170,210 L30,210 Z" fill="#1E8A3A"/>
-      <path d="M72,86 L104,150 L40,150 Z" fill="#FFFFFF" stroke="#12294D"
-            stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.38"/>
-      <path d="M118,60 L160,150 L84,150 Z" fill="#FFFFFF" stroke="#12294D"
-            stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-      <path d="M118,60 L129,88 L104,92 Z" fill="#C7D6E6"/>
-      <g fill="#2FAE4E">
-        <path d="M156,90 L172,116 L140,116 Z"/>
-        <path d="M156,102 L175,132 L137,132 Z"/>
-        <path d="M156,116 L178,150 L134,150 Z"/>
-        <rect x="152" y="150" width="8" height="13" rx="1.5"/>
-      </g>
-      <path d="M98,146 C88,158 108,166 94,178 C80,190 102,200 86,214 C78,221 90,230 80,238"
-            fill="none" stroke="url(#river)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M98,146 C88,158 108,166 94,178 C80,190 102,200 86,214 C78,221 90,230 80,238"
-            fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="4" stroke-linecap="round"/>
-    </g>
-  </g>
-  <g transform="translate(230,0)">
-    <text x="0" y="118" font-family="DejaVu Sans" font-weight="bold" font-size="88" fill="#12294D">Basin<tspan fill="#0B6FC9">OS</tspan></text>
-    <text x="2" y="150" font-family="DejaVu Sans" font-weight="bold" font-size="19" letter-spacing="2" fill="#12294D">AI-POWERED ENVIRONMENTAL</text>
-    <text x="2" y="174" font-family="DejaVu Sans" font-weight="bold" font-size="19" letter-spacing="2" fill="#12294D">INTELLIGENCE OPERATING SYSTEM</text>
-  </g>
+
+  <!-- Circle -->
+  <circle cx="55" cy="55" r="42" fill="#0B2341"/>
+
+  <!-- Mountains -->
+  <path d="M30 67 L43 38 L55 56 L68 32 L82 67 Z"
+        fill="#2EAF4A"/>
+
+  <!-- River -->
+  <path d="M30 70
+           C40 63 48 80 58 70
+           C67 61 76 78 82 70"
+        stroke="url(#river)"
+        stroke-width="5"
+        fill="none"
+        stroke-linecap="round"/>
+
+  <!-- BasinOS -->
+  <text x="110"
+        y="50"
+        font-size="34"
+        font-family="Montserrat,Arial,sans-serif"
+        font-weight="700"
+        fill="#0B2341">
+    Basin<tspan fill="#2EAF4A">OS</tspan>
+  </text>
+
+  <text x="112"
+        y="76"
+        font-size="12"
+        font-family="Arial,sans-serif"
+        fill="#666">
+    SMART WATER INTELLIGENCE PLATFORM
+  </text>
+
 </svg>
